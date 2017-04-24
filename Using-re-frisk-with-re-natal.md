@@ -11,7 +11,16 @@ Add `re-frisk-remote` and `re-frisk-sidecar` into dev dependencies in project.cl
                                  [re-frisk-sidecar "0.4.5"]]}}
 ```
 
-Open dev/env/android/main.cljs and dev/env/ios/main.cljs and add re-frisk in both 
+Open env/dev/env/user.clj and add re-frisk-sidecar
+
+```clojure
+(ns user
+  (:require [re-frisk-sidecar.core :as rfs]))
+
+(rfs/-main)
+```
+
+Open env/dev/env/android/main.cljs and env/dev/env/ios/main.cljs and add re-frisk in both 
 
 ```clojure
 (ns ^:figwheel-no-load env.android.main
