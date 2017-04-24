@@ -26,7 +26,7 @@ Open dev/env/android/main.cljs and dev/env/ios/main.cljs and add re-frisk in bot
 
 And you can use 
 
-`lein re-frisk user-re-natal` to change  re-frisk host
+`lein re-frisk use-re-natal` to change  re-frisk host
 
 and re-frisk server will be running automatically with running RN build
 
