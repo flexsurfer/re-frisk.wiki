@@ -28,7 +28,7 @@ And you can use
 
 `lein re-frisk use-re-natal` to change  re-frisk host
 
-and re-frisk server will be running automatically with running RN build
+re-frisk server will be running automatically with RN build
 
 ```
 Figwheel: Starting nREPL server on port: 7888
