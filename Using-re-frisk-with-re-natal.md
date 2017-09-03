@@ -2,18 +2,18 @@ You can integrate re-frisk into re-natal environment and run re-frisk server aut
 
 Add re-frisk leiningen plugin into project.clj
 
-`:plugins [[lein-figwheel "0.5.8"]]`
+`:plugins [[lein-re-frisk "0.5.0"]]`
 
 Add `re-frisk-remote` and `re-frisk-sidecar` into dev dependencies in project.clj
 
 ```clojure
-:profiles {:dev  {:dependencies [[re-frisk-remote "0.4.2"]
-                                 [re-frisk-sidecar "0.4.5"]]}}
+:profiles {:dev  {:dependencies [[re-frisk-remote "0.5.0"]
+                                 [re-frisk-sidecar "0.5.0"]]}}
 ```
 
 Open env/dev/env/user.clj and add re-frisk-sidecar
 
-```clojure
+```cljs
 (ns user
   (:require [re-frisk-sidecar.core :as rfs]))
 
@@ -22,7 +22,7 @@ Open env/dev/env/user.clj and add re-frisk-sidecar
 
 Open env/dev/env/android/main.cljs and env/dev/env/ios/main.cljs and add re-frisk in both 
 
-```clojure
+```cljs
 (ns ^:figwheel-no-load env.android.main
   (:require [re-frisk-remote.core :as rr]))
 
