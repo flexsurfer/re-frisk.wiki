@@ -2,13 +2,13 @@ You can integrate re-frisk into re-natal environment and run re-frisk server aut
 
 Add re-frisk leiningen plugin into project.clj
 
-`:plugins [[lein-re-frisk "0.5.1"]]`
+`:plugins [[lein-re-frisk "0.5.5"]]`
 
 Add `re-frisk-remote` and `re-frisk-sidecar` into dev dependencies in project.clj
 
 ```clojure
-:profiles {:dev  {:dependencies [[re-frisk-remote "0.5.0"]
-                                 [re-frisk-sidecar "0.5.1"]]}}
+:profiles {:dev  {:dependencies [[re-frisk-remote "0.5.3"]
+                                 [re-frisk-sidecar "0.5.4"]]}}
 ```
 
 Open env/dev/env/user.clj and add re-frisk-sidecar
